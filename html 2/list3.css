@@ -1,0 +1,22 @@
+ul{
+
+margin: 0 0 15px;
+padding: 0;
+list-style: none;
+text-align: center;
+
+
+}
+
+ul li {
+display: inline;
+
+}
+ul li a{
+
+color: rgb(15, 18, 1);
+background-color: tomato;
+padding: 10px 35px;
+
+
+}
